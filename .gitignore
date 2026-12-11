@@ -1,0 +1,16 @@
+.env
+env/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+*.db
+*.sqlite3
+# Phase 9: audit trail (contains patient_id hashes and request metadata).
+logs/
+
+# Local agent working data (session logs / notes), not part of the deliverable.
+.workbuddy-ai/
+
+# Local evaluation artifacts produced by scripts/evaluate_rag.py.
+eval/reports/
